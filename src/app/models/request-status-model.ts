@@ -1,0 +1,1 @@
+export type RequestStatus = 'init' | 'loading' | 'Exito' | 'Fallo';

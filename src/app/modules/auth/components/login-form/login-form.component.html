@@ -54,6 +54,11 @@
         This field should be greater than 6 characters
       </p>
     </div>
+    <div *ngIf="status === 'Fallo'">
+      <p class="font-mediu text-center text-red-500 text-xs mt-1 ml-1">
+        Your CREDENTIALS are invalid :(
+      </p>
+    </div>
   </div>
   <div>
     <app-btn
